@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certadso"
+version = "0.1.0"
+description = "Reference implementation of CERTA-DSO certified domain specialization"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Kamal Taha"}]
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+crypto = ["cryptography>=42.0.0"]
+test = ["pytest>=8.0.0"]
+
+[project.scripts]
+certadso = "certadso.cli:main"
